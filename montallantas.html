@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio de Montallantas - RentAutos</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .service-box {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            height: 100%;
+        }
+        .brand-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f7fa 100%);
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s;
+            height: 100%;
+        }
+        .brand-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(102,126,234,0.3);
+        }
+        .tire-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .promo-banner {
+            background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🚗 RentAutos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autos.html">Autos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="mantenimiento.html">Mantenimiento</a></li>
+                            <li><a class="dropdown-item active" href="montallantas.html">Montallantas</a></li>
+                            <li><a class="dropdown-item" href="alineacion-balanceo.html">Alineación y Balanceo</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 mb-3">🛞 Servicio de Montallantas</h1>
+            <p class="lead">Cambio profesional de llantas con las mejores marcas</p>
+        </div>
+    </div>
+
+    <!-- Promoción -->
+    <section class="container">
+        <div class="promo-banner">
+            <h2 class="mb-3">🎉 ¡Promoción Especial!</h2>
+            <p class="lead mb-0">Compra 4 llantas y recibe GRATIS: alineación + balanceo + nitrógeno</p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <section class="container mb-5">
+        <div class="row mb-5">
+            <div class="col-md-12">
+                <h2 class="text-center mb-4">¿Por qué cambiar tus llantas con nosotros?</h2>
+            </div>
+            <div class="col-md-3 text-center mb-4">
+                <div class="feature-icon">🔧</div>
+                <h5>Instalación Profesional</h5>
+                <p>Técnicos especializados en montaje de llantas</p>
+            </div>
+            <div class="col-md-3 text-center mb-4">
+                <div class="feature-icon">⚖️</div>
+                <h5>Balanceo Incluido</h5>
+                <p>Balanceo computarizado sin costo adicional</p>
+            </div>
+            <div class="col-md-3 text-center mb-4">
+                <div class="feature-icon">💨</div>
+                <h5>Inflado con Nitrógeno</h5>
+                <p>Mayor duración y mejor rendimiento</p>
+            </div>
+            <div class="col-md-3 text-center mb-4">
+                <div class="feature-icon">✅</div>
+                <h5>Garantía de Fábrica</h5>
+                <p>Todas las llantas con garantía original</p>
+            </div>
+        </div>
+
+        <!-- Marcas Disponibles -->
+        <h2 class="text-center mb-5">Marcas Disponibles</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Michelin</h5>
+                    <p class="text-muted mb-0">Premium</p>
+                    <p class="fw-bold">Desde $120</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Bridgestone</h5>
+                    <p class="text-muted mb-0">Premium</p>
+                    <p class="fw-bold">Desde $115</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Goodyear</h5>
+                    <p class="text-muted mb-0">Premium</p>
+                    <p class="fw-bold">Desde $110</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Continental</h5>
+                    <p class="text-muted mb-0">Premium</p>
+                    <p class="fw-bold">Desde $118</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Pirelli</h5>
+                    <p class="text-muted mb-0">Alta gama</p>
+                    <p class="fw-bold">Desde $130</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Yokohama</h5>
+                    <p class="text-muted mb-0">Calidad</p>
+                    <p class="fw-bold">Desde $95</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Hankook</h5>
+                    <p class="text-muted mb-0">Económico</p>
+                    <p class="fw-bold">Desde $85</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="brand-card">
+                    <div class="tire-icon">🛞</div>
+                    <h5>Kumho</h5>
+                    <p class="text-muted mb-0">Económico</p>
+                    <p class="fw-bold">Desde $80</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Servicios Adicionales -->
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="service-box">
+                    <h3 class="mb-4">📋 Servicios Incluidos</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">✓ <strong>Desmontaje</strong> de llantas usadas</li>
+                        <li class="mb-3">✓ <strong>Montaje</strong> de llantas nuevas</li>
+                        <li class="mb-3">✓ <strong>Balanceo</strong> computarizado</li>
+                        <li class="mb-3">✓ <strong>Inflado</strong> con nitrógeno</li>
+                        <li class="mb-3">✓ <strong>Válvulas</strong> nuevas</li>
+                        <li class="mb-3">✓ <strong>Inspección</strong> de frenos y suspensión</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="service-box">
+                    <h3 class="mb-4">⏰ Información del Servicio</h3>
+                    <p><strong>Tiempo de instalación:</strong> 30-45 minutos</p>
+                    <p><strong>Horario:</strong> Lunes a Sábado, 8:00 AM - 6:00 PM</p>
+                    <p><strong>Costo de instalación individual:</strong> $15 por llanta</p>
+                    <p><strong>Paquete 4 llantas:</strong> Instalación GRATIS</p>
+                    <div class="alert alert-info mt-4">
+                        <strong>💡 Consejo:</strong> Se recomienda cambiar las llantas cuando la profundidad del dibujo sea menor a 1.6mm o cada 40,000-50,000 km.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tipos de Llantas -->
+        <h2 class="text-center mb-4 mt-5">Tipos de Llantas Disponibles</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-body">
+                        <div class="tire-icon">🏙️</div>
+                        <h5>Llantas de Ciudad</h5>
+                        <p>Ideales para uso urbano diario, excelente adherencia en pavimento.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-body">
+                        <div class="tire-icon">🏔️</div>
+                        <h5>Llantas Todo Terreno</h5>
+                        <p>Perfectas para SUVs y camionetas, funcionan en asfalto y terracería.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-body">
+                        <div class="tire-icon">🏁</div>
+                        <h5>Llantas Deportivas</h5>
+                        <p>Alto rendimiento para autos deportivos, máximo agarre en curvas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <h4 class="mb-3">¿Necesitas cambiar tus llantas?</h4>
+            <a href="contacto.html" class="btn btn-primary btn-lg">Solicita una Cotización</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; 2024 RentAutos. Todos los derechos reservados.</p>
+            <p class="mb-0">Teléfono: (123) 456-7890 | Email: info@rentautos.com</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

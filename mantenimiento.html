@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio de Mantenimiento - RentAutos</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .service-box {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+        }
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .price-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            height: 100%;
+        }
+        .price-card h4 {
+            color: #1e3c72;
+            font-weight: bold;
+        }
+        .price-amount {
+            font-size: 2rem;
+            color: #764ba2;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .feature-list li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🚗 RentAutos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autos.html">Autos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item active" href="mantenimiento.html">Mantenimiento</a></li>
+                            <li><a class="dropdown-item" href="montallantas.html">Montallantas</a></li>
+                            <li><a class="dropdown-item" href="alineacion-balanceo.html">Alineación y Balanceo</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 mb-3">🔧 Servicio de Mantenimiento</h1>
+            <p class="lead">Mantén tu vehículo en óptimas condiciones</p>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <section class="container mb-5">
+        <div class="row mb-5">
+            <div class="col-lg-6">
+                <div class="service-box">
+                    <div class="service-icon text-center">🔧</div>
+                    <h3 class="text-center mb-4">Mantenimiento Preventivo</h3>
+                    <p class="text-muted mb-4">El mantenimiento preventivo es esencial para prolongar la vida útil de tu vehículo y evitar reparaciones costosas en el futuro.</p>
+                    <ul class="feature-list">
+                        <li>Cambio de aceite y filtros</li>
+                        <li>Revisión de frenos</li>
+                        <li>Inspección de suspensión</li>
+                        <li>Verificación de niveles de fluidos</li>
+                        <li>Revisión de batería</li>
+                        <li>Inspección de luces</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="service-box">
+                    <div class="service-icon text-center">🛠️</div>
+                    <h3 class="text-center mb-4">Mantenimiento Correctivo</h3>
+                    <p class="text-muted mb-4">Reparaciones especializadas para devolver tu vehículo a su mejor rendimiento cuando surgen problemas específicos.</p>
+                    <ul class="feature-list">
+                        <li>Diagnóstico computarizado</li>
+                        <li>Reparación de motor</li>
+                        <li>Sistema eléctrico</li>
+                        <li>Reparación de transmisión</li>
+                        <li>Sistema de enfriamiento</li>
+                        <li>Reparación de escape</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Paquetes de Mantenimiento -->
+        <h2 class="text-center mb-5">Paquetes de Mantenimiento</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="price-card">
+                    <h4>Básico</h4>
+                    <div class="price-amount">$45</div>
+                    <ul class="list-unstyled text-start">
+                        <li>✓ Cambio de aceite</li>
+                        <li>✓ Filtro de aceite</li>
+                        <li>✓ Revisión visual</li>
+                        <li>✓ Inflado de llantas</li>
+                    </ul>
+                    <a href="contacto.html" class="btn btn-primary mt-3">Agendar Cita</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="price-card">
+                    <h4>Intermedio</h4>
+                    <div class="price-amount">$85</div>
+                    <ul class="list-unstyled text-start">
+                        <li>✓ Todo del paquete básico</li>
+                        <li>✓ Filtro de aire</li>
+                        <li>✓ Revisión de frenos</li>
+                        <li>✓ Rotación de llantas</li>
+                        <li>✓ Limpieza inyectores</li>
+                    </ul>
+                    <a href="contacto.html" class="btn btn-primary mt-3">Agendar Cita</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="price-card">
+                    <h4>Premium</h4>
+                    <div class="price-amount">$150</div>
+                    <ul class="list-unstyled text-start">
+                        <li>✓ Todo del paquete intermedio</li>
+                        <li>✓ Cambio de bujías</li>
+                        <li>✓ Alineación incluida</li>
+                        <li>✓ Escaneo computarizado</li>
+                        <li>✓ Lavado completo</li>
+                    </ul>
+                    <a href="contacto.html" class="btn btn-primary mt-3">Agendar Cita</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Información Adicional -->
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="service-box bg-light">
+                    <h3 class="mb-4">¿Por qué elegir nuestro servicio de mantenimiento?</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>⏰ Horarios Flexibles</h5>
+                            <p>Atención de lunes a sábado de 8:00 AM a 6:00 PM</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>👨‍🔧 Técnicos Certificados</h5>
+                            <p>Personal capacitado con años de experiencia</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>🔍 Diagnóstico Gratuito</h5>
+                            <p>Evaluación inicial sin costo adicional</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>✅ Garantía de Servicio</h5>
+                            <p>Todos nuestros trabajos tienen garantía de 6 meses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <h4 class="mb-3">¿Listo para dar mantenimiento a tu vehículo?</h4>
+            <a href="contacto.html" class="btn btn-primary btn-lg">Contáctanos Ahora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; 2024 RentAutos. Todos los derechos reservados.</p>
+            <p class="mb-0">Teléfono: (123) 456-7890 | Email: info@rentautos.com</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

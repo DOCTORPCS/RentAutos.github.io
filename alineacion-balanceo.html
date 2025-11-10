@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alineación y Balanceo - RentAutos</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+        }
+        .service-box {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .benefit-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            height: 100%;
+            transition: transform 0.3s;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        .warning-box {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+            border-left: 5px solid #e74c3c;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .price-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .price-amount {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        }
+        .btn-light {
+            background: white;
+            color: #667eea;
+            border: 2px solid white;
+        }
+        .btn-light:hover {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .icon-large {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🚗 RentAutos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="autos.html">Autos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="mantenimiento.html">Mantenimiento</a></li>
+                            <li><a class="dropdown-item" href="montallantas.html">Montallantas</a></li>
+                            <li><a class="dropdown-item active" href="alineacion-balanceo.html">Alineación y Balanceo</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 mb-3">⚖️ Alineación y Balanceo</h1>
+            <p class="lead">Servicio computarizado de precisión para tu vehículo</p>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <section class="container mb-5">
+        <!-- Diferencia entre servicios -->
+        <div class="row mb-5">
+            <div class="col-lg-6 mb-4">
+                <div class="service-box">
+                    <div class="icon-large text-center">⚖️</div>
+                    <h3 class="text-center mb-4">Alineación</h3>
+                    <p class="lead">La alineación ajusta los ángulos de las ruedas según las especificaciones del fabricante.</p>
+                    <h5 class="mt-4">¿Qué ajustamos?</h5>
+                    <ul>
+                        <li><strong>Camber:</strong> Inclinación vertical de la llanta</li>
+                        <li><strong>Caster:</strong> Ángulo del eje de dirección</li>
+                        <li><strong>Toe:</strong> Convergencia o divergencia de las llantas</li>
+                    </ul>
+                    <div class="mt-4">
+                        <strong>Precio:</strong> <span class="text-primary fs-4">$45</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <div class="service-box">
+                    <div class="icon-large text-center">🎯</div>
+                    <h3 class="text-center mb-4">Balanceo</h3>
+                    <p class="lead">El balanceo distribuye uniformemente el peso de la llanta y el rin.</p>
+                    <h5 class="mt-4">¿Qué hacemos?</h5>
+                    <ul>
+                        <li><strong>Desmontaje:</strong> Retiramos cada llanta</li>
+                        <li><strong>Medición:</strong> Usamos balanceadora computarizada</li>
+                        <li><strong>Compensación:</strong> Colocamos contrapesos</li>
+                    </ul>
+                    <div class="mt-4">
+                        <strong>Precio:</strong> <span class="text-primary fs-4">$30</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Señales de alerta -->
+        <div class="warning-box">
+            <h4>⚠️ Señales de que necesitas alineación y balanceo:</h4>
+            <div class="row mt-3">
+                <div class="col-md-6">
+                    <ul>
+                        <li>El volante vibra al conducir</li>
+                        <li>El auto se desvía hacia un lado</li>
+                        <li>Desgaste irregular de las llantas</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <ul>
+                        <li>El volante no está centrado</li>
+                        <li>Ruidos extraños en las llantas</li>
+                        <li>Después de un golpe o bache fuerte</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Beneficios -->
+        <h2 class="text-center mb-5 mt-5">Beneficios de la Alineación y Balanceo</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">💰</div>
+                    <h5>Ahorro en Combustible</h5>
+                    <p>Una correcta alineación puede mejorar hasta un 10% el rendimiento de combustible.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">🛞</div>
+                    <h5>Mayor Vida de las Llantas</h5>
+                    <p>Evita el desgaste prematuro e irregular, extendiendo la vida útil de tus llantas.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">🛡️</div>
+                    <h5>Mayor Seguridad</h5>
+                    <p>Mejora el control y la estabilidad del vehículo en todo tipo de condiciones.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">🎯</div>
+                    <h5>Mejor Manejo</h5>
+                    <p>Conduce más suave y cómodo sin vibraciones ni desviaciones.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">🔧</div>
+                    <h5>Menos Desgaste</h5>
+                    <p>Protege la suspensión y otros componentes del sistema de dirección.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card">
+                    <div class="icon-large">✅</div>
+                    <h5>Precisión Computarizada</h5>
+                    <p>Usamos tecnología de punta para ajustes exactos y garantizados.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Procedimiento -->
+        <h2 class="text-center mb-5">Nuestro Procedimiento</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-3 text-center">
+                <div class="step-number">1</div>
+                <h5>Inspección Inicial</h5>
+                <p>Revisamos el estado de llantas, suspensión y dirección</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="step-number">2</div>
+                <h5>Diagnóstico Digital</h5>
+                <p>Medimos los ángulos con equipo computarizado</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="step-number">3</div>
+                <h5>Ajuste de Precisión</h5>
+                <p>Realizamos los ajustes según especificaciones</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="step-number">4</div>
+                <h5>Prueba Final</h5>
+                <p>Verificamos y entregamos reporte impreso</p>
+            </div>
+        </div>
+
+        <!-- Paquete Promocional -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <div class="price-box">
+                    <h2 class="mb-3">🎉 Paquete Completo</h2>
+                    <p class="lead">Alineación + Balanceo de 4 llantas</p>
+                    <div class="price-amount">$65</div>
+                    <p class="mb-4"><small>Precio regular: $75 | ¡Ahorra $10!</small></p>
+                    <a href="contacto.html" class="btn btn-light btn-lg">Agendar Cita Ahora</a>
+                    <div class="mt-4">
+                        <small>✓ Tiempo aproximado: 45-60 minutos<br>
+                        ✓ Incluye reporte computarizado<br>
+                        ✓ Garantía de 30 días</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recomendaciones -->
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="service-box bg-light">
+                    <h3 class="mb-4">📌 Recomendaciones</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>¿Con qué frecuencia?</h5>
+                            <ul>
+                                <li>Alineación: cada 10,000 km o 1 año</li>
+                                <li>Balanceo: cada 5,000 km o al cambiar llantas</li>
+                                <li>Después de golpes fuertes o baches</li>
+                                <li>Al instalar llantas nuevas</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Consejos adicionales</h5>
+                            <ul>
+                                <li>Revisa la presión de llantas mensualmente</li>
+                                <li>Rota las llantas cada 10,000 km</li>
+                                <li>Evita golpear banquetas y baches</li>
+                                <li>Inspecciona visualmente el desgaste</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <h4 class="mb-3">¿Tu auto necesita alineación o balanceo?</h4>
+            <a href="contacto.html" class="btn btn-primary btn-lg">Contáctanos</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; 2024 RentAutos. Todos los derechos reservados.</p>
+            <p class="mb-0">Teléfono: (123) 456-7890 | Email: info@rentautos.com</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
